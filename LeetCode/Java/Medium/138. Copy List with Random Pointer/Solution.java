@@ -15,54 +15,50 @@ class Node {
 
 class Solution {
     public Node copyRandomList(Node head) {
-        Node head2 = new Node (0);
-        Node temp2 = head2;
-        Node temp1 = head;
-
-        // creating deep copy
-        while (temp1 != null) {
-            Node t = new Node (temp1.val);
-            temp2.next = t;
-            temp2 = t;
-            temp1 = temp1.next;
+        if (head == null) {
+            return null;
         }
 
-        head2 = head2.next;
-        temp2 = head2;
-        temp1 = head;
-
-        // building alternate connections
-        Node temp = new Node (-1);
-        while (temp1 != null) {
-            temp.next = temp1;
-            temp1 = temp1.next;
-            temp = temp.next;
-
-            temp.next = temp2;
-            temp2 = temp2.next;
-            temp = temp.next;
+        // Step 1 : Clone nodes add
+        Node temp = head;
+        while (temp != null) {
+            Node cloneNode = new Node (temp.val);
+            cloneNode.next = temp.next;
+            temp.next = cloneNode;
+            temp = cloneNode.next;
         }
-        temp2  = head2;
-        temp1 = head;
 
-        // assigning random pointers
-        while (temp1 != null) {
-            if (temp1.random == null) temp2.random = null;
-            else temp2.random = temp1.random.next;
-            temp1 = temp2.next;
-            if (temp1 != null) temp2 = temp1.next;
+        // Step 2 : copy random pointers
+        temp = head;
+        while (temp != null) {
+            Node oldNode = temp;
+            Node newNode = temp.next;
+
+            // observation -> newNode ka random = oldNode ka random ka random ka next
+            if (oldNode.random != null) {
+                newNode.random = oldNode.random.next;
+            } 
+            temp = newNode.next;
         }
-        temp2 = head2;
-        temp1 = head;
-        // separating the list
-        while (temp1 != null) {
-            temp1.next = temp2.next;
-            temp1 = temp1.next;
-            if (temp1 == null) break;
-            temp2.next = temp1.next;
-            if (temp2.next == null) break;
-            temp2 = temp2.next;
-        }
-        return head2;
+
+            // Step 3 : detach this list
+            temp = head;
+            Node ansListHead = head.next;
+
+
+            while (temp != null) {
+                Node oldNode = temp;
+                Node cloneNode = temp.next;
+
+                // detach Logic
+                oldNode.next = cloneNode.next;
+                if (cloneNode.next != null) {
+                    cloneNode.next = cloneNode.next.next;
+                }
+
+                temp = temp.next;
+            }
+
+            return ansListHead;
     }
 }
