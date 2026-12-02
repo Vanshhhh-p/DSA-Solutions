@@ -55,7 +55,7 @@ class Solution {
         temp2 = head2;
         temp1 = head;
         // separating the list
-        while (temp != null) {
+        while (temp1 != null) {
             temp1.next = temp2.next;
             temp1 = temp1.next;
             if (temp1 == null) break;
