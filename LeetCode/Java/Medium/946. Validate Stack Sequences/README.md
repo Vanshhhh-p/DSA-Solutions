@@ -1,6 +1,6 @@
 # 📝 946. Validate Stack Sequences (LeetCode)
 
-🔗 [Problem Link](https://leetcode.com/problems/validate-stack-sequences/)
+🔗 [Problem Link](https://leetcode.com/problems/validate-stack-sequences/editorial/?source=submission-noac)
 
 ![Difficulty](https://img.shields.io/badge/Difficulty-Medium-orange) ![Language](https://img.shields.io/badge/Language-Java-blue)
 
