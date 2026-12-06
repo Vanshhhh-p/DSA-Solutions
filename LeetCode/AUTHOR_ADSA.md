@@ -3,7 +3,7 @@
 Track your progress on the Curated 100hrs Advanced DSA interview preparation list.
 
 ## Progress
-- **Completed:** 16 / 65 (24.6%)
+- **Completed:** 17 / 65 (26.2%)
 
 ---
 
@@ -63,7 +63,7 @@ Track your progress on the Curated 100hrs Advanced DSA interview preparation lis
 
 ### 📂 Module  2.1: Stack Fundamentals & Simula
 - [ ] Baseball Game
-- [ ] Validate Stack Sequences
+- [x] [Validate Stack Sequences](./Java/Medium/946. Validate Stack Sequences/)
 
 ### 📂 Module  2.2: Parentheses & Bracket Patte
 - [x] [Valid Parentheses](./Java/Easy/20. Valid Parentheses/)
