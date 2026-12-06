@@ -3,6 +3,9 @@ class Solution {
         boolean seq = true;
         int i = pushed[0];
         int j = popped[0];
+        if (pushed.length == 1 && popped.length == 1) {
+            if (pushed[0] == popped[0]) return true;
+        }
         Stack<Integer> st = new Stack<>();
         while (i != pushed.length && j != popped.length) {
             if (pushed[i] != popped[i]) {
