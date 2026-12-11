@@ -1,6 +1,6 @@
 # 📝 Subsequence After One Replacement (LeetCode)
 
-🔗 [Problem Link](https://leetcode.com/problems/subsequence-after-one-replacement/?envType=daily-question&envId=2026-12-11)
+🔗 [Problem Link](https://leetcode.com/problems/subsequence-after-one-replacement)
 
 ![Difficulty](https://img.shields.io/badge/Difficulty-Medium-orange) ![Language](https://img.shields.io/badge/Language-Java-blue)
 
