@@ -2,19 +2,21 @@ class Solution {
     public boolean canMakeSubsequence(String s, String t) {
 
         int i = 0, j = 0;
+        int count = 0;
 
         while (i < s.length() && j < t.length()) {
 
-            char ch = s.charAt(i);
-
-            if (ch == t.charAt(j) || 
-                (char)('a' + (ch - 'a' + 1) % 26) == t.charAt(j)) {
-
+            if (s.charAt(i) == t.charAt(j)) {
                 i++;
                 j++;
-            } 
+            }
             else {
-                j++;
+                count++;
+                i++;
+            }
+
+            if (count > 1) {
+                return false;
             }
         }
 
