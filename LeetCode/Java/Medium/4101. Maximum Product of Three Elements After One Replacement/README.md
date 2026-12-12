@@ -8,8 +8,8 @@
 Array, Math, Greedy, Sorting
 
 ### 🚀 Performance
-- **Runtime:** 8 ms
-- **Memory:** 96.3 MB
+- **Runtime:** N/A
+- **Memory:** N/A
 
 ---
 
