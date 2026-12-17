@@ -3,7 +3,7 @@
 Track your progress on the Grind 100 coding interview preparation list.
 
 ## Progress
-- **Completed:** 22 / 100 (22.0%)
+- **Completed:** 23 / 100 (23.0%)
 
 ---
 
@@ -52,7 +52,7 @@ Track your progress on the Grind 100 coding interview preparation list.
 - [x] [Add Two Numbers](./Java/Medium/2. Add Two Numbers/)
 - [x] [Copy List with Random Pointer](./Java/Medium/138. Copy List with Random Pointer/)
 - [ ] LRU Cache
-- [ ] Sort List
+- [x] [Sort List](./Java/Medium/Sort List/)
 - [ ] Merge k Sorted Lists
 
 ### 📂 Binary Tree & BST
