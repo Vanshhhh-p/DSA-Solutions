@@ -3,7 +3,7 @@
 Track your progress on the Curated 100hrs Advanced DSA interview preparation list.
 
 ## Progress
-- **Completed:** 22 / 65 (33.8%)
+- **Completed:** 23 / 65 (35.4%)
 
 ---
 
@@ -30,7 +30,7 @@ Track your progress on the Curated 100hrs Advanced DSA interview preparation lis
 ### 📂 Module  1.3: Duplicate Handling & List C
 - [x] [Remove Duplicates from Sorted List](./Java/Easy/83. Remove Duplicates from Sorted List/)
 - [x] [Remove Duplicates from Sorted List II](./Java/Medium/82. Remove Duplicates from Sorted List II/)
-- [ ] Remove Nodes From Linked List
+- [x] [Remove Nodes From Linked List](./Java/Medium/Remove Nodes From Linked List/)
 - [x] [Merge Nodes in Between Zeros](./Java/Medium/2299. Merge Nodes in Between Zeros/)
 - [ ] Insert Greatest Common Divisors in Linked List
 
