@@ -9,20 +9,20 @@
  * }
  */
 class Solution {
-    static ListNode reverse (ListNode head) {
-        ListNode prev = null;
-        ListNode curr = head;
+    // static ListNode reverse (ListNode head) {
+    //     ListNode prev = null;
+    //     ListNode curr = head;
 
-        while (curr != null) {
-            ListNode temp = curr.next;
-            curr.next = prev;
-            prev = curr;
-            curr = temp;
-        }
-        return prev;
-    }
+    //     while (curr != null) {
+    //         ListNode temp = curr.next;
+    //         curr.next = prev;
+    //         prev = curr;
+    //         curr = temp;
+    //     }
+    //     return prev;
+    // }
     public int getDecimalValue(ListNode head) {
-        head = reverse (head);
+        // head = reverse (head);
         ListNode temp = head;
         int decimal = 0;
         int power = 0;
