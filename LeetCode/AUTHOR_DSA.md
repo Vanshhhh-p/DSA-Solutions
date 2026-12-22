@@ -3,7 +3,7 @@
 Track your progress on the Curated 100hrs DSA core interview preparation list.
 
 ## Progress
-- **Completed:** 29 / 238 (12.2%)
+- **Completed:** 30 / 238 (12.6%)
 
 ---
 
@@ -286,7 +286,7 @@ Track your progress on the Curated 100hrs DSA core interview preparation list.
 - [x] [Merge Two Sorted Lists](./Java/Easy/21. Merge Two Sorted Lists/)
 - [x] [Rotate List](./Java/Medium/61. Rotate List/)
 - [x] [Add Two Numbers](./Java/Medium/2. Add Two Numbers/)
-- [ ] Convert Binary Number in a Linked List to Integer
+- [x] [Convert Binary Number in a Linked List to Integer](./Java/Easy/Convert Binary Number in a Linked List to Integer/)
 - [ ] Design HashSet
 - [ ] Design HashMap
 

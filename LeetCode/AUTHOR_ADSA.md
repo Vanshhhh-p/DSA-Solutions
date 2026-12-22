@@ -3,7 +3,7 @@
 Track your progress on the Curated 100hrs Advanced DSA interview preparation list.
 
 ## Progress
-- **Completed:** 23 / 65 (35.4%)
+- **Completed:** 24 / 65 (36.9%)
 
 ---
 
@@ -16,7 +16,7 @@ Track your progress on the Curated 100hrs Advanced DSA interview preparation lis
 - [x] [Reverse Linked List](./Java/Easy/206. Reverse Linked List/)
 - [ ] Delete Node in a Linked List
 - [x] [Middle of the Linked List](./Java/Easy/908. Middle of the Linked List/)
-- [ ] Convert Binary Number in a Linked List to Integer
+- [x] [Convert Binary Number in a Linked List to Integer](./Java/Easy/Convert Binary Number in a Linked List to Integer/)
 
 ### 📂 Module  1.2: Insertion, Deletion & Posit
 - [x] [Remove Nth Node From End of List](./Java/Medium/19. Remove Nth Node From End of List/)
