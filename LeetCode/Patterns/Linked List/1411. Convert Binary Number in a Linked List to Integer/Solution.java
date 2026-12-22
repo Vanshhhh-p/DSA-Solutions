@@ -9,12 +9,28 @@
  * }
  */
 class Solution {
-    public int getDecimalValue(ListNode head) {
-        int ans = 0;
-        while (head != null) {
-            ans = (ans << 1) | head.val;
-            head = head.next;
+    static ListNode reverse (ListNode head) {
+        ListNode prev = null;
+        ListNode curr = head;
+
+        while (curr != null) {
+            ListNode temp = curr.next;
+            curr.next = prev;
+            prev = curr;
+            curr = temp;
         }
-        return ans;
+        return prev;
+    }
+    public int getDecimalValue(ListNode head) {
+        head = reverse (head);
+        ListNode temp = head;
+        int decimal = 0;
+        int power = 0;
+        while (temp != null) {
+            decimal += temp.val * Math.pow(2, power);
+            power++;
+            temp = temp.next;
+        }
+        return decimal;
     }
 }
