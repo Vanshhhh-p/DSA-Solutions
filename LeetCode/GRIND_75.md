@@ -74,7 +74,7 @@ Track your progress on the Grind 75 coding interview preparation list.
 
 ### 📂 String
 - [ ] Longest Substring Without Repeating Characters
-- [x] [Longest Repeating Character Replacement](./Java/Medium/Longest Repeating Character Replacement/)
+- [x] [Longest Repeating Character Replacement](./Java/Medium/424. Longest Repeating Character Replacement/)
 - [x] [Minimum Window Substring](./Java/Hard/76. Minimum Window Substring/)
 - [ ] Valid Anagram
 - [ ] Group Anagrams
